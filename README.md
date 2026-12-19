@@ -73,6 +73,7 @@ The global Generative AI Songwriting, Singing Voice Synthesis &amp; Creator Audi
 | **[Loudly](https://loudly.com)** | AI music studio and royalty-free catalog combining text-to-music generation, stem separation, and instant soundtrack customization. | **~$10M–$15M Est. Valuation** (Berlin-based music technology &amp; AI platform) | **$5.99 / month** billed annually ($11.99/mo monthly for Personal plan, 300 downloads/mo) | **Forever Free Plan** (Up to **25 free AI track generations/month** and 1 free MP3 download/month for personal use) |
 
 ---
+| **[Name in Tune](https://nameintune.com)** | Personalized English song gifts from names and shared memories with lyric review before recording. | **Not publicly disclosed** | **US$9 one-time** | **2 preview credits for new accounts, valid 14 days; one preview, no card required** |
 
 ## 💻 Open-Source GitHub Projects 🛠️
 
